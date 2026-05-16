@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FloorFlow Architects</title>
+<meta name="description" content="FloorFlow Architects provides Lean manufacturing and operational excellence consulting for MSMEs, helping reduce costs, improve production flow, and implement digital transformation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fa;
+    color:#1e293b;
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    background:#06152f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 2px 20px rgba(0,0,0,0.2);
+}
+
+.logo{
+    color:white;
+    font-size:34px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#22c55e;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:180px 8% 100px;
+    background:
+    linear-gradient(rgba(2,6,23,0.88),rgba(2,6,23,0.88)),
+    url('https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:760px;
+}
+
+.hero h1{
+    font-size:72px;
+    line-height:1.15;
+    margin-bottom:35px;
+    font-weight:700;
+}
+
+.green{
+    color:#22c55e;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    color:#dbeafe;
+    margin-bottom:40px;
+}
+
+.hero-icons{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+    margin-bottom:45px;
+}
+
+.hero-icons div{
+    text-align:center;
+    color:#dbeafe;
+    font-size:15px;
+}
+
+.hero-icons span{
+    font-size:32px;
+    display:block;
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    background:#22c55e;
+    color:white;
+    padding:18px 36px;
+    border-radius:10px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#16a34a;
+    transform:translateY(-3px);
+}
+
+/* SECTIONS */
+
+section{
+    padding:110px 8%;
+    scroll-margin-top:120px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title h2{
+    font-size:48px;
+    margin-bottom:15px;
+    color:#06152f;
+}
+
+.section-title p{
+    max-width:800px;
+    margin:auto;
+    color:#64748b;
+}
+
+/* ABOUT */
+
+.about{
+    background:white;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-img img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+.about-content h3{
+    font-size:44px;
+    line-height:1.3;
+    margin-bottom:30px;
+}
+
+.about-content p{
+    margin-bottom:25px;
+    color:#475569;
+}
+
+.about-points{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-top:35px;
+}
+
+.point{
+    font-weight:600;
+}
+
+/* SERVICES */
+
+.services{
+    background:#f8fafc;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+    border-top:5px solid #2563eb;
+}
+
+.service-box:hover{
+    transform:translateY(-6px);
+}
+
+.service-box h3{
+    margin-bottom:18px;
+    color:#06152f;
+    font-size:24px;
+}
+
+/* CASE STUDIES */
+
+.case-studies{
+    background:#021127;
+    color:white;
+    overflow:hidden;
+}
+
+.case-studies .section-title h2{
+    color:white;
+}
+
+.case-studies .section-title p{
+    color:#cbd5e1;
+}
+
+.slider{
+    display:flex;
+    gap:25px;
+    width:max-content;
+    animation:scrollLeft 45s linear infinite;
+}
+
+.slider:hover{
+    animation-play-state:paused;
+}
+
+.case-card{
+    width:320px;
+    background:white;
+    color:#1e293b;
+    border-radius:16px;
+    overflow:hidden;
+    flex-shrink:0;
+}
+
+.case-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.case-content{
+    padding:25px;
+}
+
+.case-content h3{
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+/* REVIEWS */
+
+.reviews{
+    background:#f8fafc;
+    overflow:hidden;
+}
+
+.review-slider{
+    display:flex;
+    gap:25px;
+    width:max-content;
+    animation:scrollRight 55s linear infinite;
+}
+
+.review-slider:hover{
+    animation-play-state:paused;
+}
+
+.review-card{
+    width:350px;
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    flex-shrink:0;
+}
+
+.review-card p{
+    font-style:italic;
+    margin-bottom:25px;
+}
+
+.review-card h4{
+    color:#2563eb;
+}
+
+/* CONNECT */
+
+.connect{
+    background:
+    linear-gradient(rgba(2,6,23,0.92),rgba(2,6,23,0.92)),
+    url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.connect-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.connect-info h2{
+    font-size:52px;
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.connect-info p{
+    color:#cbd5e1;
+    margin-bottom:35px;
+}
+
+.contact-details div{
+    margin-bottom:25px;
+    font-size:20px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    color:#94a3b8;
+    text-align:center;
+    padding:30px;
+}
+
+/* ANIMATION */
+
+@keyframes scrollLeft{
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes scrollRight{
+    0%{
+        transform:translateX(-50%);
+    }
+    100%{
+        transform:translateX(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        padding-top:240px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .about-grid,
+    .connect-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-points{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2{
+        font-size:38px;
+    }
+
+    .connect-info h2{
+        font-size:40px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav aria-label="Primary navigation">
+
+<div class="logo">FloorFlow Architects</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#case-studies">Case Studies</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#connect">Connect</a></li>
+</ul>
+
+</nav>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Transforming MSME Manufacturing Operations Through
+<span class="green">Operational Excellence & Lean Thinking</span>
+</h1>
+
+<p>
+We help manufacturing businesses reduce operational costs,
+optimize manpower, improve production flow, and implement
+practical digital transformation systems.
+</p>
+
+<div class="hero-icons">
+
+<div>
+<span>📉</span>
+Reduce Costs
+</div>
+
+<div>
+<span>👥</span>
+Optimize Manpower
+</div>
+
+<div>
+<span>📈</span>
+Improve Flow
+</div>
+
+<div>
+<span>💻</span>
+Digital Transformation
+</div>
+
+</div>
+
+<a class="btn"
+href="https://wa.me/919035753007?text=Hi%20I%20want%20to%20discuss%20manufacturing%20consulting"
+target="_blank" rel="noopener noreferrer">
+Chat on WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="about-grid">
+
+<div class="about-content">
+
+<h3>
+Driving Operational Excellence for Manufacturing MSMEs
+</h3>
+
+<p>
+FloorFlow Architects is a manufacturing and operations consulting firm
+focused on helping MSMEs improve efficiency through Lean Manufacturing
+and process optimization.
+</p>
+
+<p>
+We specialize in identifying bottlenecks, eliminating waste,
+improving production flow, and implementing scalable systems
+that enhance productivity and profitability.
+</p>
+
+<div class="about-points">
+
+<div class="point">✅ Shopfloor Expertise</div>
+<div class="point">✅ Lean & Kaizen Driven</div>
+<div class="point">✅ Data-Backed Approach</div>
+<div class="point">✅ Sustainable Results</div>
+
+</div>
+
+</div>
+
+<div class="about-img">
+
+<img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?q=80&w=1200&auto=format&fit=crop" alt="Manufacturing operations team reviewing shopfloor plans">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="section-title">
+
+<h2>End-to-End Operational Improvement Solutions</h2>
+
+<p>
+Practical operational transformation solutions designed for manufacturing MSMEs.
+</p>
+
+</div>
+
+<div class="services-grid">
+
+<div class="service-box">
+<h3>Lean & Operational Excellence</h3>
+<p>
+Improve productivity, eliminate waste, reduce inefficiencies,
+and build sustainable Lean operations.
+</p>
+</div>
+
+<div class="service-box">
+<h3>Supply Chain & Continuous Improvement</h3>
+<p>
+Optimize material flow and implement Kaizen-driven process improvements.
+</p>
+</div>
+
+<div class="service-box">
+<h3>Warehouse & Inventory Optimization</h3>
+<p>
+Improve inventory visibility, warehouse utilization,
+and material handling efficiency.
+</p>
+</div>
+
+<div class="service-box">
+<h3>Factory Layout Re-Design</h3>
+<p>
+Improve movement flow, space utilization,
+and operational scalability.
+</p>
+</div>
+
+<div class="service-box">
+<h3>ERP & Digital Transformation</h3>
+<p>
+Align operations with ERP, MES,
+and digital tracking systems.
+</p>
+</div>
+
+<div class="service-box">
+<h3>Manpower & Throughput Optimization</h3>
+<p>
+Improve workforce productivity and operational throughput.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CASE STUDIES -->
+
+<section class="case-studies" id="case-studies">
+
+<div class="section-title">
+
+<h2>Delivering Measurable Results Across Industries</h2>
+
+<p>
+Operational improvements delivered across multiple manufacturing sectors.
+</p>
+
+</div>
+
+<div class="slider">
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop" alt="Fabric manufacturing production line">
+<div class="case-content">
+<h3>Fabric Industry</h3>
+<p>
+Production flow optimization improved throughput and reduced movement losses.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1200&auto=format&fit=crop" alt="FMCG manufacturing facility with packaging lines">
+<div class="case-content">
+<h3>FMCG Manufacturing</h3>
+<p>
+Operational improvements reduced production costs through waste reduction.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Electronics manufacturing assembly line">
+<div class="case-content">
+<h3>Electronics Manufacturing</h3>
+<p>
+MES implementation improved visibility and digital production tracking.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1200&auto=format&fit=crop" alt="Automotive component production workshop">
+<div class="case-content">
+<h3>Automotive Components Manufacturing</h3>
+<p>
+Shopfloor redesign improved material movement and space utilization.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=1200&auto=format&fit=crop" alt="Consumer durables manufacturing facility">
+<div class="case-content">
+<h3>Consumer Durables Manufacturing</h3>
+<p>
+Lean implementation improved throughput consistency and operational flow.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=1200&auto=format&fit=crop" alt="Refurbished electronics facility with organized workflow">
+<div class="case-content">
+<h3>Refurbished Electronics Industry</h3>
+<p>
+5S implementation improved organization and shopfloor productivity.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1506617420156-8e4536971650?q=80&w=1200&auto=format&fit=crop" alt="Food processing plant interior">
+<div class="case-content">
+<h3>Food Processing Industry</h3>
+<p>
+Inventory optimization reduced supply chain delays and operational losses.
+</p>
+</div>
+</div>
+
+<div class="case-card">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200&auto=format&fit=crop" alt="Fabrication workshop with machinery">
+<div class="case-content">
+<h3>Fabrication Industry</h3>
+<p>
+Operational restructuring improved manpower utilization and visibility.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+<div class="section-title">
+
+<h2>What Our Clients Say</h2>
+
+<p>
+Feedback from manufacturing leadership teams and operational stakeholders.
+</p>
+
+</div>
+
+<div class="review-slider">
+
+<div class="review-card">
+<p>
+“Operational visibility improved significantly after implementing digital tracking systems.”
+</p>
+<h4>— Plant Head | Electronics Manufacturer</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Lean practices and process optimization reduced manpower dependency and improved output.”
+</p>
+<h4>— CEO | FMCG Company</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Excellent support in 5S and Kaizen implementation. Our shopfloor culture improved drastically.”
+</p>
+<h4>— Managing Partner | Refurbished Electronics Manufacturer</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Their practical approach helped us identify real operational issues and implement sustainable solutions.”
+</p>
+<h4>— Plant Head | Automotive Components Manufacturer</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Throughput time reduced and production flow improved significantly with their guidance.”
+</p>
+<h4>— CEO | Consumer Durables Manufacturer</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Best consulting experience with measurable results and strong understanding of shopfloor realities.”
+</p>
+<h4>— Managing Director | Fabrication Company</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Inventory optimization reduced losses and improved on-time dispatch performance.”
+</p>
+<h4>— Operations Head | Food Processing Company</h4>
+</div>
+
+<div class="review-card">
+<p>
+“Their team’s shopfloor involvement and execution support was outstanding.”
+</p>
+<h4>— Plant Manager | Fabric Industry</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONNECT -->
+
+<section class="connect" id="connect">
+
+<div class="connect-grid">
+
+<div class="connect-info">
+
+<h2>Let’s Build Smarter Manufacturing Operations</h2>
+
+<p>
+Facing production inefficiencies, high manpower costs,
+inventory losses, or scaling challenges?
+Let’s discuss how we can help transform your operations.
+</p>
+
+<a class="btn"
+href="https://wa.me/919035753007?text=Hi%20I%20want%20to%20book%20a%20consultation"
+target="_blank" rel="noopener noreferrer">
+Chat on WhatsApp
+</a>
+
+</div>
+
+<div class="contact-details">
+
+<div>
+📞 Phone<br>
++91 9035753007
+</div>
+
+<div>
+📧 Email<br>
+connect@floorflowarchitect.in
+</div>
+
+<div>
+📍 Location<br>
+Bangalore, India
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 FloorFlow Architects. All Rights Reserved.
+</footer>
+
+</body>
+
+</html>
